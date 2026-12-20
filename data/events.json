@@ -1,0 +1,46 @@
+[
+  {
+    "id": "54f7e37d-3091-4020-8634-b3d731894c8a",
+    "title": "Astana Tech Meetup",
+    "city": "Astana",
+    "date": "2027-01-28",
+    "capacity": 150,
+    "createdAt": "2026-12-20T10:00:00.000Z",
+    "updatedAt": "2026-12-20T10:00:00.000Z"
+  },
+  {
+    "id": "9dc7becb-bbba-463d-adae-d488d15b09b0",
+    "title": "Almaty Jazz Night",
+    "city": "Almaty",
+    "date": "2027-02-14",
+    "capacity": 300,
+    "createdAt": "2026-12-20T10:05:00.000Z",
+    "updatedAt": "2026-12-20T10:05:00.000Z"
+  },
+  {
+    "id": "3f9dd255-39b0-461f-8cdb-97925f981e9b",
+    "title": "AITU Hackathon",
+    "city": "Astana",
+    "date": "2027-03-06",
+    "capacity": 80,
+    "createdAt": "2026-12-20T10:10:00.000Z",
+    "updatedAt": "2026-12-20T10:10:00.000Z"
+  },
+  {
+    "id": "4b9da66a-3c52-4703-a79a-aab1d821210b",
+    "title": "Nauryz Festival",
+    "city": "Shymkent",
+    "date": "2027-03-22",
+    "createdAt": "2026-12-20T10:15:00.000Z",
+    "updatedAt": "2026-12-20T10:15:00.000Z"
+  },
+  {
+    "id": "b20ab942-216e-4635-a539-67201f974ac6",
+    "title": "Startup Pitch Day",
+    "city": "Almaty",
+    "date": "2027-04-10",
+    "capacity": 120,
+    "createdAt": "2026-12-20T10:20:00.000Z",
+    "updatedAt": "2026-12-20T10:20:00.000Z"
+  }
+]
