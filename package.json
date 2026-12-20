@@ -1,0 +1,17 @@
+{
+  "name": "assignment1-kudaibergen",
+  "version": "1.0.0",
+  "description": "Events JSON API in pure Node.js (Web Technologies 2, Assignment 1, variant 5)",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "author": "Amir Kudaibergen",
+  "license": "ISC",
+  "dependencies": {}
+}
